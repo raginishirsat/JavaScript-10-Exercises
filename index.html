@@ -1,0 +1,124 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>10 JavaScript Exercises</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>10 JavaScript Exercises</h1>
+    <p>My Interactive JavaScript Learning Journey</p>
+</header>
+
+<main>
+
+    <!-- ARRAYS -->
+    <section>
+        <h2>Part 1: Arrays</h2>
+
+        <div class="exercise">
+            <h3>1. Sum of Array Numbers</h3>
+            <input type="text" id="sumInput" placeholder="Enter numbers: 10,20,30">
+            <button onclick="showSum()">Calculate Sum</button>
+            <p id="sumResult">Result will appear here.</p>
+        </div>
+
+        <div class="exercise">
+            <h3>2. Find Largest Number</h3>
+            <input type="text" id="largestInput" placeholder="Enter numbers: 10,20,30">
+            <button onclick="showLargest()">Find Largest</button>
+            <p id="largestResult">Result will appear here.</p>
+        </div>
+
+        <div class="exercise">
+            <h3>3. Filter Even Numbers</h3>
+            <input type="text" id="evenInput" placeholder="Enter numbers: 1,2,3,4">
+            <button onclick="showEven()">Show Even Numbers</button>
+            <p id="evenResult">Result will appear here.</p>
+        </div>
+    </section>
+
+
+    <!-- OBJECTS -->
+    <section>
+        <h2>Part 2: Objects</h2>
+
+        <div class="exercise">
+            <h3>4. Student Information</h3>
+            <input type="text" id="studentName" placeholder="Enter your name">
+            <input type="text" id="studentCourse" placeholder="Enter your course">
+            <input type="text" id="studentYear" placeholder="Enter your year">
+            <input type="text" id="studentCollege" placeholder="Enter college name">
+            <button onclick="showStudent()">Show Student</button>
+            <p id="studentResult">Student details will appear here.</p>
+        </div>
+
+        <div class="exercise">
+            <h3>5. Count Object Properties</h3>
+            <input type="text" id="propertyInput" placeholder="Enter property names separated by commas">
+            <button onclick="showProperties()">Count Properties</button>
+            <p id="propertyResult">Result will appear here.</p>
+        </div>
+    </section>
+
+
+    <!-- FUNCTIONS -->
+    <section>
+        <h2>Part 3: Functions</h2>
+
+        <div class="exercise">
+            <h3>6. Even or Odd</h3>
+            <input type="number" id="numberInput" placeholder="Enter a number">
+            <button onclick="checkNumber()">Check Number</button>
+            <p id="numberResult">Result will appear here.</p>
+        </div>
+
+        <div class="exercise">
+            <h3>7. Factorial Calculator</h3>
+            <input type="number" id="factorialInput" placeholder="Enter a whole number">
+            <button onclick="calculateFactorial()">Calculate Factorial</button>
+            <p id="factorialResult">Result will appear here.</p>
+        </div>
+    </section>
+
+
+    <!-- DOM -->
+    <section>
+        <h2>Part 4: DOM Manipulation</h2>
+
+        <div class="exercise">
+            <h3>8. Interactive Counter</h3>
+            <h2 id="counter">0</h2>
+            <button onclick="decreaseCounter()">-</button>
+            <button onclick="increaseCounter()">+</button>
+            <button onclick="resetCounter()">Reset</button>
+        </div>
+
+        <div class="exercise">
+            <h3>9. Change Background Colour</h3>
+            <button onclick="changeBackground()">Change Colour</button>
+        </div>
+
+        <div class="exercise">
+            <h3>10. To-Do List</h3>
+            <input type="text" id="taskInput" placeholder="Enter your task">
+            <button onclick="addTask()">Add Task</button>
+            <ul id="taskList"></ul>
+        </div>
+
+    </section>
+
+</main>
+
+<footer>
+    <p>Created by Ragini | SDM Technology Internship</p>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>

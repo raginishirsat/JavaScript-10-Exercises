@@ -1,0 +1,25 @@
+# What I Learned – 10 JavaScript Exercises
+
+I completed 10 JavaScript exercises using HTML, CSS, and JavaScript.
+
+1. Arrays
+- Learned to calculate the sum of numbers.
+- Learned to find the largest number.
+- Learned to filter even numbers.
+
+2. Objects
+- Learned to create and access object properties.
+- Learned to count object properties.
+
+3. Functions
+- Learned to check even and odd numbers.
+- Learned to calculate the factorial of a number.
+
+4. DOM Manipulation
+- Created an interactive counter.
+- Learned to change the webpage background colour.
+- Created a To-Do List with add and delete functionality.
+
+I also learned how to take user input, handle events, validate data, and display results dynamically.
+
+This project improved my practical JavaScript skills and problem-solving abilities.
